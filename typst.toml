@@ -1,0 +1,11 @@
+[package]
+name = "repl"
+version = "0.1.0"
+entrypoint = "repl.typ"
+authors = ["William John Holden"]
+license = "MIT"
+description = "IPython-style REPL sessions."
+repository = "https://github.com/wjholden/repl"
+categories = ["text", "layout"]
+disciplines = ["computer-science", "engineering"]
+exclude = ["example.pdf", "example.typ"]
